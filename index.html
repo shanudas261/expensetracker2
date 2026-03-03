@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="loginform">
+        <label for="expense">Choose expense amount:</label>
+        <input type="text" id="expense">
+        <label for="description">Choose description:</label>
+        <input type="text" id="description">
+        <label for="category">Choose category</label>
+        <select name="category" id="category">
+            <option value="rent">Rent</option>
+            <option value="food">Food</option>
+            <option value="elecrticity">Elecrticity</option>
+            <option value="transportation">Transportation</option>
+            <option value="clothing">Clothin</option>
+            <option value="medical">Medical</option>
+        </select>
+        <button type="submit">Add expense</button>
+        <br><br>
+        <ul class="expenseList">
+
+        </ul>
+
+    </form>
+    <script src="index.js"></script>
+    
+</body>
+</html>
